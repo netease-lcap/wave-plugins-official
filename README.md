@@ -6,6 +6,7 @@ Wave 官方插件集合，包含多种 AI 辅助开发工具、文档处理、�
 
 | 插件 | 描述 |
 |------|------|
+| **code-modernization** | 把存量老系统交给 Wave：先摸清它是什么、能做什么，再出评估、交互式地图、从代码里挖出的业务规则、由人拍板的改造计划，最后完成同栈升级 / 重写 / 重建，并用脚本级证据证明新代码的行为与旧代码一致；含安全加固、单页报告与 8 个专家子代理。移植自 Anthropic 官方插件 code-modernization 1.1.0（实时进度面板暂未移植） |
 | **code2spec** | 分析代码仓库，自动识别功能模块并生成编号规格说明文档（多智能体架构） |
 | **commit-skills** | 简化的 Git 工作流技能，支持提交、推送和创建 Pull Request |
 | **cw-sdd-procode** | 高码项目的端云协同 SDD 开发工具集：按迭代规格（`docs/<迭代>/specs` 与 `plans`）审计现状、拆分任务并生成端侧与云侧代码；在独立 worktree 开发分支开发，按需推送当前分支或合并 master |
@@ -72,6 +73,7 @@ wave-plugins-official/
 ├── .wave-plugin/
 │   └── marketplace.json      # 插件市场注册表
 ├── plugins/
+│   ├── code-modernization/   # 存量系统现代化（升级 / 重写 / 重建 + 独立验证）
 │   ├── code2spec/            # 代码转规格说明
 │   ├── commit-skills/        # Git 工作流技能
 │   ├── cw-sdd-procode/       # SDD 端云协同开发与推送（高码项目）
