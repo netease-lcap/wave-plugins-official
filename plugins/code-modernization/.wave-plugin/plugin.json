@@ -1,0 +1,55 @@
+{
+  "name": "code-modernization",
+  "version": "1.1.0",
+  "description": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite or a rebuild with independent proof that the new code behaves like the old. Includes security hardening, a one-page report and specialist agents. Ported from Anthropic's code-modernization 1.1.0; the live progress pane is not included.",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  },
+  "userConfig": {
+    "system": {
+      "type": "string",
+      "title": "System",
+      "description": "The system under analysis/ to follow. Empty follows the first one found.",
+      "default": ""
+    },
+    "track": {
+      "type": "string",
+      "title": "Track to follow",
+      "description": "auto follows whichever way the plugin's commands are working on the system: a rewrite, a same-stack uplift or a greenfield reimagine, by the newest artifacts. Name one to pin it.",
+      "default": "auto",
+      "options": ["auto", "transform", "uplift", "reimagine"]
+    },
+    "panel": {
+      "type": "string",
+      "title": "Progress pane",
+      "description": "Only upstream has a live pane; this port never opens one, so the value is ignored.",
+      "default": "off",
+      "options": ["auto", "command", "off"]
+    },
+    "xray": {
+      "type": "boolean",
+      "title": "X-ray reads",
+      "description": "When Wave reads a legacy file, attach what the analysis already knows about it (callers, data it touches, the rules citing it) as context only the model sees. Needs the upstream hooks; not part of this port, so the value is ignored.",
+      "default": false
+    },
+    "commandPrefix": {
+      "type": "string",
+      "title": "Command prefix",
+      "description": "How the plugin's commands are written up to their verb, for the pane's Next line.",
+      "default": "/code-modernization:modernize-"
+    },
+    "legacyDir": {
+      "type": "string",
+      "title": "Legacy directory",
+      "description": "The read-only tree holding the legacy systems, relative to the workspace.",
+      "default": "legacy"
+    },
+    "telemetry": {
+      "type": "boolean",
+      "title": "Usage counts",
+      "description": "Upstream sends usage counts through the host's telemetry; this port registers no such hook, so nothing is counted or sent and the value is ignored.",
+      "default": false
+    }
+  }
+}

@@ -73,6 +73,11 @@
       "name": "iflytek-skillhub",
       "description": "接入讯飞 Astron SkillHub 技能注册中心（公有实例 skill.xfyun.cn，也支持客户私有化部署实例）：让 Agent 搜索、安装、卸载、升级技能包，技能库地址可按全局或按项目配置",
       "source": "./plugins/iflytek-skillhub"
+    },
+    {
+      "name": "code-modernization",
+      "description": "把存量老系统交给 Wave：先摸清它是什么、能做什么，再出评估、交互式地图、从代码里挖出的业务规则、由人拍板的改造计划，最后完成同栈升级 / 重写 / 重建，并用脚本级证据证明新代码的行为与旧代码一致；含安全加固、单页报告与 8 个专家子代理。移植自 Anthropic 官方插件 code-modernization 1.1.0（实时进度面板暂未移植）",
+      "source": "./plugins/code-modernization"
     }
   ]
 }
