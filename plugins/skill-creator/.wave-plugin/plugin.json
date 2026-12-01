@@ -1,0 +1,9 @@
+{
+  "name": "skill-creator",
+  "description": "Create new skills, improve existing skills, and measure skill performance: draft with the user, run with-skill / baseline evals, review outputs in a local viewer, iterate, and optimize the description for better triggering.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}
