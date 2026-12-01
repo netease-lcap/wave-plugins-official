@@ -75,6 +75,11 @@
       "source": "./plugins/security-audit"
     },
     {
+      "name": "skill-creator",
+      "description": "技能创建与迭代评测：和用户一起起草 SKILL.md、写测试用例、跑带技能/不带技能对照评测、在本地查看器里逐例评审、按反馈迭代，并优化 description 的触发准确率（移植自 Anthropic 官方插件市场）",
+      "source": "./plugins/skill-creator"
+    },
+    {
       "name": "iflytek-skillhub",
       "description": "接入讯飞 Astron SkillHub 技能注册中心（公有实例 skill.xfyun.cn，也支持客户私有化部署实例）：让 Agent 搜索、安装、卸载、升级技能包，技能库地址可按全局或按项目配置",
       "source": "./plugins/iflytek-skillhub"
